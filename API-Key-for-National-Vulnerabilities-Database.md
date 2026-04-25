@@ -6,6 +6,10 @@ and the OWASP Vulnerability Checker may (and does) fail.
 
 You need to get an API key and store it as a Repository "secret" with the expected key name.
 
+This is described in OWASP Dependency Check Github project:
+
+<https://github.com/dependency-check/DependencyCheck>
+
 
 ## Getting an API Key for the NVD Database
 
